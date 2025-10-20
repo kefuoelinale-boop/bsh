@@ -1,0 +1,45 @@
+
+css
+ body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;}
+header {list-style: none;
+  padding: 0;background-color:blue;text-align:center;}
+a{text-decoration:none;color:#0057b7;white}
+nav ul li { margin: 0 10px;}
+nav ul li a {   color: white;
+  text-decoration: none;}
+ background: #004d99;
+  color: green;
+  padding: 1rem;
+  text-align: center;} nav ul {   margin:0 10px;}
+nav ul{color: white;text-decoration:none}
+.hero img {
+  width: 40%;
+  height: auto; }
+.clothing-grid {display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+  padding: 20px;}
+.clothing-grid .item { border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  transition: transform 0.3s; }
+.clothing-grid .item:hover { transform: scale(1.05);}
+img { max-width: 100%;
+  height: auto;}
+
+  background: #004d99;
+  color: white;
+  padding: 1rem;
+  text-align: center;} nav ul {   margin:0 10px;}
+nav ul{color: green;text-decoration:none}
+
+nav{background-color:#0057b7;green
+padding:1rem;display:flex;justify-content:center;flex-wrap:wrap}
+
+section.music{display:flex;flex-wrap:wrap;gap:2rem;}
+article{flex:1 1 300px;background-color:3ffffff;white background
+padding:1rem;border-left:5px solid #008000;green accent}
